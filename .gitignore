@@ -1,0 +1,95 @@
+# =========================
+# GLOBAL / ROOT
+# =========================
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local env / secrets
+.env
+*.local
+
+# =========================
+# REACT
+# =========================
+
+react/node_modules/
+react/build/
+react/dist/
+react/.env
+react/.env.local
+react/.env.development.local
+react/.env.test.local
+react/.env.production.local
+
+# Vite cache
+react/.vite/
+
+# =========================
+# ANGULAR
+# =========================
+
+angular/node_modules/
+angular/dist/
+angular/.angular/
+angular/.env
+angular/.env.local
+
+# Angular cache
+angular/.cache/
+
+# Angular build artifacts
+angular/out-tsc/
+angular/coverage/
+
+# =========================
+# BACKEND (NODE / EXPRESS)
+# =========================
+
+backend/node_modules/
+backend/dist/
+backend/build/
+backend/.env
+backend/.env.local
+
+# Runtime / temp
+backend/tmp/
+backend/temp/
+backend/uploads/
+backend/*.pid
+
+# =========================
+# TEST / COVERAGE
+# =========================
+
+coverage/
+*.lcov
+
+# =========================
+# OPTIONAL PACKAGE LOCK RULES
+# =========================
+# Keep package-lock.json usually
+# Do NOT ignore unless you really want to
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
