@@ -33,34 +33,34 @@ Thumbs.db
 # REACT
 # =========================
 
-react/node_modules/
-react/build/
-react/dist/
-react/.env
-react/.env.local
-react/.env.development.local
-react/.env.test.local
-react/.env.production.local
+react-frontend/node_modules/
+react-frontend/build/
+react-frontend/dist/
+react-frontend/.env
+react-frontend/.env.local
+react-frontend/.env.development.local
+react-frontend/.env.test.local
+react-frontend/.env.production.local
 
 # Vite cache
-react/.vite/
+react-frontend/.vite/
 
 # =========================
 # ANGULAR
 # =========================
 
-angular/node_modules/
-angular/dist/
-angular/.angular/
-angular/.env
-angular/.env.local
+angular-frontend/node_modules/
+angular-frontend/dist/
+angular-frontend/.angular/
+angular-frontend/.env
+angular-frontend/.env.local
 
 # Angular cache
-angular/.cache/
+angular-frontend/.cache/
 
 # Angular build artifacts
-angular/out-tsc/
-angular/coverage/
+angular-frontend/out-tsc/
+angular-frontend/coverage/
 
 # =========================
 # BACKEND (NODE / EXPRESS)
