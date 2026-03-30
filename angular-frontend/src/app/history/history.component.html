@@ -1,0 +1,26 @@
+<div class="history-container">
+
+  <h2 class="title">Chat History</h2>
+
+  <div *ngIf="messages.length > 0; else noHistory">
+    <div *ngFor="let chat of messages; let i = index" class="history-card">
+
+      <div class="card-header">
+        <span class="index">#{{ i + 1 }}</span>
+        <span class="date">{{ chat.createdAt | date:'short' }}</span>
+      </div>
+
+      <div class="card-body">
+        <p class="prompt">
+          <span>You:</span> {{ chat.prompt }}
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+  <ng-template #noHistory>
+    <p>No chat history found.</p>
+  </ng-template>
+
+</div>

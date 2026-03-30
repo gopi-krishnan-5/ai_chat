@@ -1,0 +1,74 @@
+.history-container {
+  min-height: 100vh;
+  padding: 20px;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: #f8fafc;
+  font-family: "Georgia", serif;
+}
+
+.title {
+  text-align: center;
+  color: gold;
+  margin-bottom: 25px;
+  font-size: 28px;
+}
+
+.history-card {
+  background: #1e293b;
+  border: 1px solid gold;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  padding: 15px;
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.2);
+  transition: 0.3s;
+}
+
+.history-card:hover {
+  transform: scale(1.01);
+  box-shadow: 0 0 15px gold;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 13px;
+  color: #cbd5f5;
+}
+
+.index {
+  color: gold;
+  font-weight: bold;
+}
+
+.date {
+  font-style: italic;
+}
+
+.card-body p {
+  margin: 8px 0;
+  line-height: 1.5;
+}
+
+.prompt span {
+  color: #38bdf8;
+  font-weight: bold;
+}
+
+.response span {
+  color: #facc15;
+  font-weight: bold;
+}
+
+.history-container {
+  overflow-y: auto;
+}
+
+.history-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.history-container::-webkit-scrollbar-thumb {
+  background: gold;
+  border-radius: 10px;
+}
