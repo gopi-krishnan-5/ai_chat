@@ -10,7 +10,7 @@ export default function Chat() {
   const [showMenu, setShowMenu] = useState(false);
   const [route, setRoute] = useState("");
 
-  const angularBase = "http://localhost:4200";
+  const angularBase = "https://ai-chat-c2l8.vercel.app/";
 
   useEffect(() => {
     const token = localStorage.getItem("token");
