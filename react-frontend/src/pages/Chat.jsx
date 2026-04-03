@@ -32,7 +32,7 @@ export default function Chat() {
       setPrompt("");
 
       const res = await axios.post(
-        "https://ai-chat-kegi.onrender.com/api/chat/send",
+        "https://ai-chat-h6ld.onrender.com/api/chat/send",
         { prompt: currentPrompt },
         { headers: { Authorization: token } }
       );

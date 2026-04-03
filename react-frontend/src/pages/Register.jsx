@@ -17,7 +17,7 @@ export default function Register() {
 
     try {
       const res = await axios.post(
-        "https://ai-chat-kegi.onrender.com/api/auth/register",
+        "https://ai-chat-h6ld.onrender.com/api/auth/register",
         data
       );
 
