@@ -15,7 +15,7 @@ export default function Login() {
     }
 
     try {
-      const res = await axios.post("http://localhost:5000/api/auth/login", data);
+      const res = await axios.post("https://ai-chat-kegi.onrender.com/api/auth/login", data);
 
       localStorage.setItem("token", res.data.token);
       localStorage.setItem("username", res.data.username);

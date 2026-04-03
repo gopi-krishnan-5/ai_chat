@@ -24,7 +24,7 @@ export class HistoryComponent implements OnInit {
       return;
     }
 
-    const res = await axios.get('http://localhost:5000/api/history', {
+    const res = await axios.get('https://ai-chat-kegi.onrender.com/api/history', {
       headers: {
         Authorization: `Bearer ${token}`
       }
