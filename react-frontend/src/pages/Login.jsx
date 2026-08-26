@@ -50,6 +50,9 @@ export default function Login() {
         />
 
         <button onClick={login}>Login</button>
+        <p className="link" onClick={() => (window.location.href = "/forgot-password")}>
+          Forgot Password?
+        </p>
 
         <p>
           Don't have an account?{" "}
