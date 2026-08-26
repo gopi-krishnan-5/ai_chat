@@ -465,6 +465,9 @@ body {
     font-size: 14px;
   }
 
+  .chat-footer input {
+    width: 80%}
+
   .chat-footer button {
     padding: 10px 16px;
   }
